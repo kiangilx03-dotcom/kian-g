@@ -1,1 +1,96 @@
-kan
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kian Gil Futebol</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#111;
+color:white;
+}
+header{
+background:#009933;
+padding:20px;
+text-align:center;
+}
+header h1{
+margin:0;
+}
+.hero{
+padding:40px;
+text-align:center;
+}
+button{
+padding:12px 25px;
+background:gold;
+border:none;
+border-radius:8px;
+font-size:18px;
+cursor:pointer;
+}
+#noticias{
+padding:20px;
+}
+.card{
+background:#222;
+margin:15px 0;
+padding:15px;
+border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Kian Gil</h1>
+<p>⚽ Notícias Atualizadas da Copa do Mundo</p>
+</header>
+
+<div class="hero">
+<h2>Bem-vindo!</h2>
+<p>O seu portal de futebol.</p>
+
+<button onclick="carregarNoticias()">
+Atualizar Notícias
+</button>
+</div>
+
+<div id="noticias"></div>
+
+<script>
+
+function carregarNoticias(){
+
+document.getElementById("noticias").innerHTML=`
+
+<div class="card">
+<h3>🏆 Copa do Mundo</h3>
+<p>Acompanhe os jogos, resultados e notícias da competição.</p>
+</div>
+
+<div class="card">
+<h3>⚽ Mercado da Bola</h3>
+<p>Transferências dos principais clubes do mundo.</p>
+</div>
+
+<div class="card">
+<h3>🔥 Destaques do Dia</h3>
+<p>Últimas novidades do futebol internacional.</p>
+</div>
+
+`;
+
+}
+
+carregarNoticias();
+
+</script>
+
+</body>
+</html>
